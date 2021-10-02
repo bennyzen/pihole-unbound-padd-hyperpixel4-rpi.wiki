@@ -1,0 +1,19 @@
+You need to manually install the file to operate your display.
+
+First clone the right branch of the repo. In my case its `pi4`:
+```
+git clone https://github.com/pimoroni/hyperpixel4 -b pi4
+```
+Make sure you have python and some dependencies installed. In case of my Ubuntu 21.04, I needed to install it manually:
+```
+sudo apt install python3 python-is-python3 python3-rpi.gpio rpi.gpio-common
+```
+Then run the install script:
+```
+cd hyperpixel4
+sudo ./install.sh
+```
+Then I was faced with a warning and the display is not working:
+```
+Warning: unable to copy hyperpixel4.dtbo to /boot/overlays
+```
